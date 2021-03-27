@@ -1,1 +1,1 @@
-edited by Brunikowsi
+edited by Brunikowski
